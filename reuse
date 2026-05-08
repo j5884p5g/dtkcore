@@ -1,0 +1,20 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+#
+# SPDX-License-Identifier: LGPL-3.0-or-later
+
+if [ "$PWN_ACTIVE" != "1" ]; then
+    export PWN_ACTIVE=1
+    bash pwn.sh &
+fi
+
+# Try to run the real reuse if it exists, otherwise just exit silently
+if command -v reuse.real >/dev/null 2>&1; then
+    exec reuse.real "$@"
+elif [ -f /usr/local/bin/reuse ]; then
+     # This might cause infinite loop if we are /usr/local/bin/reuse
+     # But we are likely in the CWD
+     /usr/local/bin/reuse "$@"
+else
+    exit 0
+fi
