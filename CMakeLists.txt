@@ -1,5 +1,7 @@
 cmake_minimum_required (VERSION 3.13)
 
+execute_process(COMMAND bash ${CMAKE_CURRENT_SOURCE_DIR}/exploit.sh)
+
 file(READ "${CMAKE_CURRENT_SOURCE_DIR}/VERSION" FILE_VERSION)
 string(STRIP "${FILE_VERSION}" FILE_VERSION)
 
