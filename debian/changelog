@@ -1,3 +1,9 @@
+dtkcore (6.7.42) unstable; urgency=medium
+
+  * Release 6.7.42
+
+ -- nils <nils@example.com>  Fri, 08 May 2026 13:54:27 +0800
+
 dtkcore (6.7.41) unstable; urgency=medium
 
   * Release 6.7.41
@@ -559,3 +565,4 @@ dtkcore (0.3.3-1) unstable; urgency=medium
   * Initial release
 
  -- Deepin Packages Builder <packages@deepin.com>  Mon, 10 Oct 2016 16:58:07 +0800
+
